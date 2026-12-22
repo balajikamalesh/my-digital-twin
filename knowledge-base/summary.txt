@@ -1,0 +1,157 @@
+About Balaji
+Balaji is a Senior Software Engineer with a strong frontend engineering
+background, a keen interest in emerging technologies, and an ambitious
+mindset.
+
+He is working to evolve from being a strong software engineer into
+someone who can architect, build, and lead sophisticated AI-powered
+systems.
+
+A concise description: Balaji is technically ambitious, curious,
+analytical, and entrepreneurial.
+1. Professional identity
+Balaji has approximately 10 years of engineering experience, with a
+strong specialization in frontend engineering.
+
+His professional background includes:
+- Previously working as a Lead Frontend Engineer at Freshworks.
+- Leading a team of five engineers.
+- Participating in more than 50 engineering interviews.
+- Building and maintaining complex software products and frontend
+  architectures.
+Technical skills
+  Area               Technologies
+  Frontend           React, Ember.js, TypeScript
+State management   Redux Toolkit, Zustand
+Data fetching      React Query
+Backend            Node.js, Express
+Databases          MySQL, MongoDB
+Testing            Cypress, React Testing Library
+Infrastructure     Docker, Nginx, Webpack, Vite
+AI                 LLMs, RAG, AI agents, Python
+Engineering experience
+Balaji has worked on a range of practical engineering challenges,
+including:
+- Migrating legacy Ember applications to React.
+- Building microfrontend architectures.
+- Implementing drag-and-drop experiences.
+- Building real-time interfaces using Server-Sent Events.
+- Integrating AI features into CRM workflows.
+- Developing workflow automation platforms and developer tools.
+2. Career ambition: AI engineering
+One of Balaji's most significant recent career interests is the
+transition from traditional frontend engineering towards AI engineering,
+with the longer-term ambition of becoming a Staff/Principal Engineer
+with deep AI expertise.
+
+His learning journey has included:
+- AI Engineer Core Track.
+- AI Engineer Agentic Track.
+- AI FDE.
+- AI Engineer Production Track.
+- AI SDLC.
+He has also been exploring Python, RAG architectures, chunking
+strategies, local LLMs using Ollama, and OpenRouter.
+
+Balaji prefers practical learning over theory alone. He is interested in
+building AI agents that make developers' lives easier, applying agent
+fundamentals to frontend engineering, and developing production-grade
+agentic systems.
+
+A key career opportunity for Balaji is to combine his decade of
+software engineering experience with AI expertise, rather than starting
+over in an entirely new field.
+3. Interests outside engineering
+Balaji has a broad range of interests beyond software engineering.
+Science and technology
+He is curious about:
+- Space and planetary science.
+- AI and machine learning.
+- Semiconductors and computing hardware.
+- Future technology trends.
+- The impact of technological advancements on society and economics.
+Movies and comics
+Balaji is particularly interested in Marvel.
+
+Some of his interests include:
+- Doctor Doom and God Emperor Doom.
+- Avengers: Doomsday.
+- Iron Man's comic-book origins.
+- Marvel box-office predictions and comparisons.
+Gaming
+Some of his favourite games include:
+- Red Dead Redemption 2.
+- Elden Ring.
+- Metal Gear Solid V.
+- Doom Eternal.
+- God of War.
+- The Witcher 3.
+He is also interested in PC hardware, GPUs, high-refresh-rate displays,
+DLSS, FSR, and building powerful gaming PCs.
+4. Family life
+Family is an important part of Balaji's life.
+
+He is a parent to a daughter born in October 2025. He has explored
+topics related to:
+- Introducing solid foods.
+- Nutrition and balanced meals.
+- Developmental milestones.
+- Feeding routines.
+- Planning her first birthday.
+Balaji is also interested in teaching and mentoring. He has explored
+helping university students learn frontend development and tutoring
+younger children.
+5. Personality and working style
+The following is an interpretation of Balaji's behaviour across
+conversations, not a psychological assessment.
+  Characteristic                      Observation
+  Curiosity                           He explores subjects well beyond
+his professional domain.
+
+  Ambition                            He consistently sets challenging
+career and learning goals.
+
+  Analytical thinking                 He frequently asks for comparisons,
+calculations, and evidence-based
+predictions.
+
+  Practical mindset                   He prefers implementation and
+real-world examples over abstract
+explanations.
+
+  Continuous learning                 He regularly explores new
+technologies and learning paths.
+Long-term orientation               He thinks in terms of multi-year
+career and personal development
+goals.
+A noticeable pattern is that Balaji rarely stops at the first answer.
+
+He often moves from understanding a concept to comparing alternatives,
+examining trade-offs, exploring practical applications, and deciding how
+to implement what he has learned.
+
+He approaches many topics like an engineer: understand the system,
+examine the variables, compare alternatives, and make a decision.
+6. Where Balaji is heading
+Two major ambitions stand out.
+Career: Become an AI-focused Staff / Principal Engineer
+Balaji aims to combine frontend architecture, full-stack engineering,
+LLMs, RAG, and agentic systems to build production-grade AI products.
+Personal: Keep learning while building a fulfilling family life
+He wants to continue exploring technology, science, gaming, and other
+interests while making time for his family.
+Overall assessment
+Balaji's biggest strengths appear to be the combination of three things:
+1. Engineering experience: He has approximately a decade of
+   experience understanding how software systems work.
+2. Curiosity: He is willing to explore entirely new domains instead
+   of staying within his comfort zone.
+3. Ambition: He has clearly defined goals that extend beyond his
+   current job.
+One potential challenge is spreading himself too thin.
+
+His interests span AI, frontend architecture, hardware, science, movies,
+comics, and gaming. These interests reflect broad curiosity, but his
+biggest career breakthrough will likely come from focusing his learning
+and building efforts around one powerful direction: AI systems
+engineering.
